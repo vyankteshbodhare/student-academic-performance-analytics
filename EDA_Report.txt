@@ -1,0 +1,5 @@
+Exploratory Data Analysis Report - Unit 5 Analytics Dashboard
+1. Computed class mean, median, min, max, and standard deviation of marks using NumPy.
+2. Analysed attendance averages and ranges across records.
+3. Grouped records by subject and semester to find top-performing subjects, semesters, and toppers.
+4. Flagged students scoring below 60 marks or below 75% attendance for academic support.

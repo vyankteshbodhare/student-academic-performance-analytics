@@ -1,0 +1,6 @@
+Data Cleaning Report - Unit 5 Analytics Dashboard
+1. Loaded raw records from student_dataset.csv into a Pandas DataFrame.
+2. Converted marks and attendance columns to numeric values, coercing invalid entries to NaN.
+3. Imputed missing marks using subject-wise mean (with overall mean fallback) and rounded to 2 decimals.
+4. Imputed missing attendance using overall mean and clipped marks and attendance between 0 and 100.
+5. Added grade and support_needed columns and exported cleaned_dataset.csv.

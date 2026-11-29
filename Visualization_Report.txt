@@ -1,0 +1,4 @@
+Data Visualization Report - Unit 5 Analytics Dashboard
+1. dashboard_overview.png: Bar chart of subject average marks, pie chart of grade distribution, histogram of marks, and box plot of marks by semester.
+2. performance_trends.png: Count plot of grades and heatmap of student marks across subjects.
+3. semester_line_trend.png: Line graph comparing semester-wise average marks and attendance.

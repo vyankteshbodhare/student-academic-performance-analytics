@@ -1,0 +1,9 @@
+roll_no,name,department,semester,subject,marks,attendance
+1101,Aarav,AIML,Sem1,Python,92.0,94.0
+1102,Diya,AIML,Sem1,IDS,88.0,90.0
+1103,Rohan,CSE,Sem1,Python,64.0,72.0
+1104,Ananya,CSE,Sem1,IDS,79.0,85.0
+1105,Kabir,AIML,Sem2,EngineeringMathematics,,88.0
+1106,Meera,ENTC,Sem2,Python,55.0,68.0
+1107,Vivaan,CSE,Sem2,EngineeringMathematics,84.0,
+1285,Jackk,AIML,Sem2,IDS,95.0,96.0
